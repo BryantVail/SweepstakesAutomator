@@ -1,6 +1,6 @@
 ﻿namespace Sweepstakes.Repository
 {
-    public class Class1
+    public class Sweepstakes_dapper_repository
     {
 
     }

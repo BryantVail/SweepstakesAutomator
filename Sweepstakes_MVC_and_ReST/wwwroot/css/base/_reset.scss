@@ -1,0 +1,88 @@
+
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0;
+}
+
+html { 
+  font-size: 100%; 
+  -webkig-font-smoothing: atialiased;
+  -moz-osx-font-smoothing: grayscale; 
+  scroll-behavior: smooth; 
+}
+
+body { 
+  line-height: 1.5; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+  background-color: #fff; 
+  color: #111; 
+  min-height: 100vh; 
+  text-rendering: optimizeSpeed;
+}
+
+// remove default spacing on headings & normalize font weight
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600; 
+  margin: 0; 
+}
+
+a { 
+  text-decoration: none; 
+  color: inherit; 
+
+}
+
+img, 
+picture, 
+video, 
+canvas, 
+svg { 
+  display: block; 
+  max-width: 100%; 
+  height: auto;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* Reset forms */
+button, 
+input, 
+select, 
+textarea { 
+  font: inherit; 
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+}
+
+button {
+  cursor: pointer; 
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, 
+  *::before, 
+  *::after {
+    animation: none !important; 
+    transition: none !important; 
+    scroll-behavior: auto !important; 
+  }
+}
+
+
+
+
+

@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Sweepstakes.Shared\Sweepstakes.Models.csproj" />
+  </ItemGroup>
+
 </Project>
